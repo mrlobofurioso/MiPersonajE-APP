@@ -1,0 +1,1 @@
+Este é um arquivo de teste para demonstrar operações do GitHub CLI.
